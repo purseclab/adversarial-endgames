@@ -1,0 +1,7 @@
+# Versions the published experiments ran with (Python 3.12).
+chess==1.10.0          # python-chess: chess rules, Syzygy probing, UCI engines
+torch==2.4.0           # RNG of the chess uniform sampler; TensorBoard writer
+tensorboard==2.17.0
+tqdm==4.67.1
+pydraughts==0.6.7      # draughts rules and the Hub engine protocol
+pyffish==0.0.89        # xiangqi rules (Fairy-Stockfish bindings)

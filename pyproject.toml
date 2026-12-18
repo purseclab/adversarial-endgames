@@ -1,0 +1,22 @@
+[project]
+name = "adversarial-endgames"
+version = "1.0.0"
+description = "Searching endgame position space for positions where game engines blunder, judged by endgame tablebases"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["chess", "torch", "tensorboard", "tqdm", "pydraughts", "pyffish"]
+
+[project.optional-dependencies]
+plots = ["numpy", "matplotlib", "seaborn"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.isort]
+line_length = 120
+multi_line_output = 0
+known_first_party = ["adversarial_endgames"]

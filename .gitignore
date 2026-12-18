@@ -1,0 +1,26 @@
+# Site-specific SLURM settings (copied from scripts/slurm/site.env.example)
+scripts/slurm/site.env
+
+# Engine binaries and run outputs (see README: Outputs)
+engines/
+fens_v2/
+fens_no_tb/
+tensorboard/
+checkpoints/
+density/
+logs/
+
+# Built probe servers
+tools/egdb_probe
+tools/xqtb_probe
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Figures written by plots/make_figures.py
+figures/

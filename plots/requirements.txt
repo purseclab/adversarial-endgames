@@ -1,0 +1,4 @@
+# For plots/ only; the experiments do not need these. Versions the paper figures were made with.
+numpy==1.26.2
+matplotlib==3.8.0
+seaborn==0.12.2
