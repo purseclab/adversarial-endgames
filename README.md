@@ -133,9 +133,14 @@ unless `RESUME=1` is set.
 | The figures, from the runs above | `python plots/make_figures.py` (see `plots/README.md`) |
 | The AS-LE ablation table | `python plots/ablation_stats.py` |
 
+Winter's evaluation network was finetuned with Winter's public training code,
+[rosenthj/WinterTraining](https://github.com/rosenthj/WinterTraining), which
+mixes the discovered positions into Winter's training data as additional
+datasets.
+
 Not part of this release: the code that computes the transferability matrix
-(the computed matrix is in `plots/data/`), the Winter finetuning and
-re-attack, the proof games and the Lichess analysis.
+(the computed matrix is in `plots/data/`), the finetuned Winter network used
+for the re-attack, the proof games and the Lichess analysis.
 
 The search comparisons use a budget of 2,048,000 steps (2000 log steps of
 1024); replicates are added with `REPS="base _r2 _r3"`. Results vary between
